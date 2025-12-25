@@ -3,8 +3,13 @@
 ## Stojadinović Bogdan 1028/2025
 
 **Urađeno za ovaj zadatak:** 
+- Za slucaj upotrebe Online kupovina i rezervacija dodati dijagrami aktivnosti, sekvence, dijagram stanja sedišta i BPMN dijagram procesa.
+- Za slucaj upotrebe Kupovina na blagajni dodati dijagrami aktivnosti i sekvence.
+- Za sve slucajeve upotrebe ažurirani .tex i .pdf fajlovi kako bi sadržali propratne dijagrame.
+- U saradnji sa ostalim članovima tima napravljen DFD dijagram konteksta i DFD dijagram nivoa 0. 
 
-**Planirano za naredni zadatak:** 
+**Planirano za naredni zadatak:**
+- U saradnji sa ostalim članovima tima napraviti model baze podataka i predlog arhitekture sistema.
 
 ## Paunović Marko 1039/2025
 
