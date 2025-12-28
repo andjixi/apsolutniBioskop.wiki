@@ -9,13 +9,15 @@
 ## Paunović Marko 1039/2025
 
 **Urađeno za ovaj zadatak:** 
-
+- U saradnji sa ostalim članovima tima napravljen model baze podataka i nacrtan njen dijaram.
+- U okviru main.tex dodate tabele i njihovi atributi prateći dijagram baze. 
 **Planirano za naredni zadatak:** 
+- U saradnji sa ostalim članovima tima napraviti predlog arhitekture sistema i prateće dijagrame.
 
 ## Jovanović Anđela 1035/2025
 
 **Urađeno za ovaj zadatak:** 
-- U saradnji sa ostalim članovima tima napravljen model baze podataka i nacrtan njegov dijaram.
+- U saradnji sa ostalim članovima tima napravljen model baze podataka i nacrtan njen dijaram.
 - U okviru main.tex dodate tabele i njihovi atributi prateći dijagram baze. 
 
 **Planirano za naredni zadatak:** 
