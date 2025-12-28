@@ -16,7 +16,7 @@
 
 **Urađeno za ovaj zadatak:** 
 - U saradnji sa ostalim članovima tima napravljen model baze podataka i nacrtan njegov dijaram.
-- U okviru main.tex dodate tabele i njihovi atributi, prateći dijagram baze. 
+- U okviru main.tex dodate tabele i njihovi atributi prateći dijagram baze. 
 
 **Planirano za naredni zadatak:** 
 - U saradnji sa ostalim članovima tima napraviti predlog arhitekture sistema i prateće dijagrame.
