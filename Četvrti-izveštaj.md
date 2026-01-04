@@ -16,4 +16,8 @@
 
 **Urađeno za ovaj zadatak:** 
 
+- U saradnji sa ostalim članovima tima napisan predlog arhitekture sa propratnim dijagramima.
+
 **Planirano za naredni zadatak:** 
+
+- Napraviti skice/slike predloga korisničkog interfejsa interfjesa.
