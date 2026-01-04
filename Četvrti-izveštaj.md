@@ -1,0 +1,19 @@
+# Nedelja: 03.01. - 09.01.
+
+## Stojadinović Bogdan 1028/2025
+
+**Urađeno za ovaj zadatak:** 
+
+**Planirano za naredni zadatak:**
+
+## Paunović Marko 1039/2025
+
+**Urađeno za ovaj zadatak:** 
+
+**Planirano za naredni zadatak:** 
+
+## Jovanović Anđela 1035/2025
+
+**Urađeno za ovaj zadatak:** 
+
+**Planirano za naredni zadatak:** 
