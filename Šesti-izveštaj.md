@@ -1,4 +1,4 @@
-# Nedelja: 10.01. - 18.01.
+# Nedelja: 19.01. - 31.01.
 
 ## Stojadinović Bogdan 1028/2025
 
