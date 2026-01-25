@@ -18,6 +18,8 @@
 **Urađeno za ovaj zadatak:** 
 - Dodat opis korisničkog interfejsa u okviru glavne dokumentacije. 
 - Ažuriran README.md fajl. 
+- Reorganizacija repozitorijuma. 
+- Priprema za odbranu. 
 
 **Planirano za naredni zadatak:** 
-- Priprema za odbranu. 
+- Odbrana.
