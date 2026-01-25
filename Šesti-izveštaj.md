@@ -3,8 +3,13 @@
 ## Stojadinović Bogdan 1028/2025
 
 **Urađeno za ovaj zadatak:** 
+- Dodat opis korisničkog interfejsa u okviru glavne dokumentacije. 
+- Ažuriran README.md fajl. 
+- Reorganizacija repozitorijuma. 
+- Priprema za odbranu. 
 
 **Planirano za naredni zadatak:**
+- Odbrana.
 
 
 ## Paunović Marko 1039/2025
